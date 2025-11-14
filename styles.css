@@ -34,3 +34,7 @@ button {
     background: darkgreen;
 }
 
+#reset-btn {
+    background: rgb(0, 0, 0);
+}
+

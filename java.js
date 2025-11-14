@@ -16,4 +16,8 @@ function save() {
 
 }
 
+function reset() {
+    saveEl.innerText = "Previous entries: "
+}
+
 
